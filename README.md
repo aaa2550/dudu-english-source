@@ -31,19 +31,19 @@
 
 ### 练习功能截图
 
-![练习页总览](screenshots/01-practice-overview.jpg)
+<p align="center"><img src="screenshots/01-practice-overview.jpg" alt="练习页总览" width="100%" /></p>
 
-![听写模式](screenshots/01-practice-overview.jpg)
+<p align="center"><img src="screenshots/01-practice-overview.jpg" alt="听写模式" width="100%" /></p>
 
-![拼词模式](screenshots/01-practice-word-order.jpg)
+<p align="center"><img src="screenshots/01-practice-word-order.jpg" alt="拼词模式" width="100%" /></p>
 
-![学习模式](screenshots/01-practice-study.jpg)
+<p align="center"><img src="screenshots/01-practice-study.jpg" alt="学习模式" width="100%" /></p>
 
-![口语模式](screenshots/01-practice-speaking.jpg)
+<p align="center"><img src="screenshots/01-practice-speaking.jpg" alt="口语模式" width="100%" /></p>
 
-![打字模式](screenshots/01-practice-typing.jpg)
+<p align="center"><img src="screenshots/01-practice-typing.jpg" alt="打字模式" width="100%" /></p>
 
-![练习设置](screenshots/01-practice-settings.jpg)
+<p align="center"><img src="screenshots/01-practice-settings.jpg" alt="练习设置" width="100%" /></p>
 
 ## 双语视频详情页
 
@@ -55,7 +55,7 @@
 - 点击视频下方单词查询音标与翻译
 - 保存视频进度，支持下载英文字幕和中文字幕
 
-![双语视频详情页](screenshots/02-bilingual-video-detail.jpg)
+<p align="center"><img src="screenshots/02-bilingual-video-detail.jpg" alt="双语视频详情页" width="100%" /></p>
 
 ## 文章阅读详情页
 
@@ -66,77 +66,77 @@
 - 生词预习、已掌握标记、文章收藏、句子练习和单词练习
 - 读后小测、完成记录、加入书架和“已读懂”状态
 
-![文章阅读详情页](screenshots/03-reading-detail.jpg)
+<p align="center"><img src="screenshots/03-reading-detail.jpg" alt="文章阅读详情页" width="100%" /></p>
 
 ## 导航页截图
 
 ### 1. 首页
 
-![首页](screenshots/01-home.jpg)
+<p align="center"><img src="screenshots/01-home.jpg" alt="首页" width="100%" /></p>
 
 ### 2. 我的课程
 
-![我的课程](screenshots/nav-my-courses.jpg)
+<p align="center"><img src="screenshots/nav-my-courses.jpg" alt="我的课程" width="100%" /></p>
 
 ### 3. 课程中心
 
-![课程中心](screenshots/nav-course-market.jpg)
+<p align="center"><img src="screenshots/nav-course-market.jpg" alt="课程中心" width="100%" /></p>
 
 ### 4. 课程分类
 
-![课程分类](screenshots/nav-course-guide.jpg)
+<p align="center"><img src="screenshots/nav-course-guide.jpg" alt="课程分类" width="100%" /></p>
 
 ### 5. 错题复习
 
-![错题复习](screenshots/nav-mistake-book.jpg)
+<p align="center"><img src="screenshots/nav-mistake-book.jpg" alt="错题复习" width="100%" /></p>
 
 ### 6. 词汇学习
 
-![词汇学习](screenshots/nav-vocab-study.jpg)
+<p align="center"><img src="screenshots/nav-vocab-study.jpg" alt="词汇学习" width="100%" /></p>
 
 ### 7. 分级学习
 
-![分级学习](screenshots/nav-difficulty-learning.jpg)
+<p align="center"><img src="screenshots/nav-difficulty-learning.jpg" alt="分级学习" width="100%" /></p>
 
 ### 8. 查单词
 
-![查单词](screenshots/nav-vocab-search.jpg)
+<p align="center"><img src="screenshots/nav-vocab-search.jpg" alt="查单词" width="100%" /></p>
 
 ### 9. 双语视频
 
-![双语视频](screenshots/nav-bilingual-videos.jpg)
+<p align="center"><img src="screenshots/nav-bilingual-videos.jpg" alt="双语视频" width="100%" /></p>
 
 ### 10. 英语阅读
 
-![英语阅读](screenshots/nav-reading.jpg)
+<p align="center"><img src="screenshots/nav-reading.jpg" alt="英语阅读" width="100%" /></p>
 
 ### 11. 学习排行
 
-![学习排行](screenshots/nav-leaderboard.jpg)
+<p align="center"><img src="screenshots/nav-leaderboard.jpg" alt="学习排行" width="100%" /></p>
 
 ### 12. 限时挑战
 
-![限时挑战](screenshots/nav-challenge.jpg)
+<p align="center"><img src="screenshots/nav-challenge.jpg" alt="限时挑战" width="100%" /></p>
 
 ### 13. 每周联赛
 
-![每周联赛](screenshots/nav-league.jpg)
+<p align="center"><img src="screenshots/nav-league.jpg" alt="每周联赛" width="100%" /></p>
 
 ### 14. 学习搭子
 
-![学习搭子](screenshots/nav-friends.jpg)
+<p align="center"><img src="screenshots/nav-friends.jpg" alt="学习搭子" width="100%" /></p>
 
 ### 15. 金句收藏册
 
-![金句收藏册](screenshots/nav-collection.jpg)
+<p align="center"><img src="screenshots/nav-collection.jpg" alt="金句收藏册" width="100%" /></p>
 
 ### 16. 会员中心
 
-![会员中心](screenshots/nav-upgrade.jpg)
+<p align="center"><img src="screenshots/nav-upgrade.jpg" alt="会员中心" width="100%" /></p>
 
 ### 17. 合伙人中心
 
-![合伙人中心](screenshots/nav-partner.jpg)
+<p align="center"><img src="screenshots/nav-partner.jpg" alt="合伙人中心" width="100%" /></p>
 
 ## 管理后台
 
@@ -144,46 +144,13 @@
 
 双语视频后台支持 YouTube 链接批量创建任务、下载视频和字幕、查看任务进度与失败原因、分类管理、启用/停用和下架删除。
 
-## 目录结构
-
-```text
-learner-portal-web/   学员端 React + TypeScript + Vite
-admin-console/        管理端 React + TypeScript + Vite + Ant Design
-platform-api/         Spring Boot 共享后端
-database/sql/         MySQL 结构与增量脚本
-WeChatProjects/       微信小程序端
-object-storage/       MinIO 对象存储
-gateway-nginx/        Nginx 网关
-github-showcase/      GitHub 对外介绍与页面截图
-```
-
-## 本地启动
-
-```bash
-# 学员端
-cd learner-portal-web
-npm install
-npm run dev
-
-# 管理端
-cd admin-console
-npm install
-npm run dev
-
-# 后端（需要 JDK 17 与 Maven）
-cd platform-api
-mvn spring-boot:run
-```
-
-生产部署和数据库说明请查看仓库原有的技术文档与 `docs/tech/`。数据库脚本不会自动初始化或覆盖已有数据。
-
 ## 获取源码与合作联系
 
 如果你需要源码授权、部署协助或定制开发，请添加微信：**dudu_english_source**。
 
-下面二维码为页面展示占位图，发布项目时请替换成实际联系二维码：
+下面使用网站 Logo 作为联系入口占位图，发布项目时请替换成实际微信二维码：
 
-![源码咨询微信二维码占位图](wechat-qr-placeholder.jpg)
+<p align="center"><img src="wechat-contact-logo.png" alt="源码咨询微信二维码占位图" width="180" /></p>
 
 ## 许可说明
 
