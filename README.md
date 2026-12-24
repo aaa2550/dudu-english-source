@@ -31,8 +31,6 @@
 
 ### 练习功能截图
 
-<p align="center"><img src="screenshots/01-practice-overview.jpg" alt="练习页总览" width="100%" /></p>
-
 <p align="center"><img src="screenshots/01-practice-overview.jpg" alt="听写模式" width="100%" /></p>
 
 <p align="center"><img src="screenshots/01-practice-word-order.jpg" alt="拼词模式" width="100%" /></p>
@@ -146,11 +144,9 @@
 
 ## 获取源码与合作联系
 
-如果你需要源码授权、部署协助或定制开发，请添加微信：**dudu_english_source**。
+如需源码授权、部署协助或定制开发，请扫码添加微信，或搜索微信号 **165632152**。
 
-下面使用网站 Logo 作为联系入口占位图，发布项目时请替换成实际微信二维码：
-
-<p align="center"><img src="wechat-contact-logo.png" alt="源码咨询微信二维码占位图" width="180" /></p>
+<p align="center"><img src="wechat-contact.jpg" alt="微信 165632152 的好友二维码" width="320" /></p>
 
 ## 许可说明
 
