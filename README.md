@@ -4,7 +4,7 @@
 
 哇学社（句游）是一套面向中文学习者的英语学习网站源码，覆盖课程学习、听写练习、词汇复习、双语视频跟读、文章精读、学习排行和运营管理后台。
 
-这个目录用于对外介绍项目并集中展示真实页面截图。截图来自本地运行中的学员端页面，数据内容仅用于展示界面效果。
+以下截图来自学员端。「我的课程」使用课程中心的真实课程组成示例课表，学习记录仅供演示。
 
 ## 项目亮点
 
@@ -31,17 +31,17 @@
 
 ### 练习功能截图
 
-<p align="center"><img src="screenshots/01-practice-overview.jpg" alt="听写模式" width="100%" /></p>
+<p align="center"><img src="screenshots/01-practice-overview-sentence.jpg" alt="听写模式" width="100%" /></p>
 
-<p align="center"><img src="screenshots/01-practice-word-order.jpg" alt="拼词模式" width="100%" /></p>
+<p align="center"><img src="screenshots/01-practice-word-order-sentence.jpg" alt="拼词模式" width="100%" /></p>
 
-<p align="center"><img src="screenshots/01-practice-study.jpg" alt="学习模式" width="100%" /></p>
+<p align="center"><img src="screenshots/01-practice-study-sentence.jpg" alt="学习模式" width="100%" /></p>
 
-<p align="center"><img src="screenshots/01-practice-speaking.jpg" alt="口语模式" width="100%" /></p>
+<p align="center"><img src="screenshots/01-practice-speaking-sentence.jpg" alt="口语模式" width="100%" /></p>
 
-<p align="center"><img src="screenshots/01-practice-typing.jpg" alt="打字模式" width="100%" /></p>
+<p align="center"><img src="screenshots/01-practice-typing-sentence.jpg" alt="打字模式" width="100%" /></p>
 
-<p align="center"><img src="screenshots/01-practice-settings.jpg" alt="练习设置" width="100%" /></p>
+<p align="center"><img src="screenshots/01-practice-settings-sentence.jpg" alt="练习设置" width="100%" /></p>
 
 ## 双语视频详情页
 
@@ -53,7 +53,7 @@
 - 点击视频下方单词查询音标与翻译
 - 保存视频进度，支持下载英文字幕和中文字幕
 
-<p align="center"><img src="screenshots/02-bilingual-video-detail.jpg" alt="双语视频详情页" width="100%" /></p>
+<p align="center"><img src="screenshots/02-bilingual-video-detail-bilingual.jpg" alt="双语视频播放中，中英文字幕同步显示" width="100%" /></p>
 
 ## 文章阅读详情页
 
@@ -64,7 +64,7 @@
 - 生词预习、已掌握标记、文章收藏、句子练习和单词练习
 - 读后小测、完成记录、加入书架和“已读懂”状态
 
-<p align="center"><img src="screenshots/03-reading-detail.jpg" alt="文章阅读详情页" width="100%" /></p>
+<p align="center"><img src="screenshots/03-reading-detail-bilingual.jpg" alt="文章精读，中英文逐句对照" width="100%" /></p>
 
 ## 导航页截图
 
@@ -74,15 +74,15 @@
 
 ### 2. 我的课程
 
-<p align="center"><img src="screenshots/nav-my-courses.jpg" alt="我的课程" width="100%" /></p>
+<p align="center"><img src="screenshots/nav-my-courses-covers.jpg" alt="我的课程" width="100%" /></p>
 
 ### 3. 课程中心
 
-<p align="center"><img src="screenshots/nav-course-market.jpg" alt="课程中心" width="100%" /></p>
+<p align="center"><img src="screenshots/nav-course-market-covers.jpg" alt="课程中心" width="100%" /></p>
 
 ### 4. 课程分类
 
-<p align="center"><img src="screenshots/nav-course-guide.jpg" alt="课程分类" width="100%" /></p>
+<p align="center"><img src="screenshots/nav-course-guide-covers.jpg" alt="课程分类" width="100%" /></p>
 
 ### 5. 错题复习
 
